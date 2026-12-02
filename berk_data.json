@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-02T20:53:50.100Z",
+  "updatedAt": "2026-12-02T20:54:27.375Z",
   "settings": {
-    "appName": "DRAGON",
+    "appName": "BERK",
     "subtitle": "عالم التنانين",
     "heroKicker": "✦ من عالم بيرك ✦",
     "heroTitle": "كيف تروض تنينك",
     "heroDescription": "حين تصبح الصداقة أقوى من الخوف، تبدأ أعظم مغامرة بين فتى من الفايكنج وتنين لم يعرفه أحد حق المعرفة.",
     "heroImage": "images\/poster_hidden_world.jpg",
-    "accent": "#FF6E91",
+    "accent": "#42A7D2",
     "welcome": "اختر رحلتك، وحلّق فوق بيرك."
   },
   "groups": [
