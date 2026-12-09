@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T18:45:15.857Z",
+  "updatedAt": "2026-12-09T18:46:28.808Z",
   "settings": {
     "appName": "BERK",
     "subtitle": "عالم التنانين",
     "heroKicker": "✦ من عالم بيرك ✦",
     "heroTitle": "كيف تروض تنينك",
     "heroDescription": "حين تصبح الصداقة أقوى من الخوف، تبدأ أعظم مغامرة بين فتى من الفايكنج وتنين لم يعرفه أحد حق المعرفة.",
-    "heroImage": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mxgau9qi.jpg",
+    "heroImage": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mxgaw25p.jpg",
     "accent": "#D2A36A",
     "welcome": "اختر رحلتك، وحلّق فوق بيرك."
   },
@@ -154,17 +154,17 @@
   ],
   "guide": [
     {
-      "icon": "🐲",
+      "icon": "flame",
       "title": "التنين",
       "text": "مخلوقات ذكية، لكل واحد منها شخصية وطريقة مختلفة في التواصل."
     },
     {
-      "icon": "⚔️",
+      "icon": "flame",
       "title": "الفايكنج",
       "text": "الشجاعة ليست بالقوة فقط، بل بالقدرة على تغيير ما اعتقدناه مستحيلًا."
     },
     {
-      "icon": "❄️",
+      "icon": "flame",
       "title": "السماء",
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
