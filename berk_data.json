@@ -1,14 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T18:46:28.808Z",
+  "updatedAt": "2026-12-09T18:47:41.665Z",
   "settings": {
     "appName": "BERK",
     "subtitle": "عالم التنانين",
     "heroKicker": "✦ من عالم بيرك ✦",
     "heroTitle": "كيف تروض تنينك",
     "heroDescription": "حين تصبح الصداقة أقوى من الخوف، تبدأ أعظم مغامرة بين فتى من الفايكنج وتنين لم يعرفه أحد حق المعرفة.",
-    "heroImage": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mxgaw25p.jpg",
-    "accent": "#D2A36A",
+    "heroImage": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mxgaxeu8.jpg",
+    "accent": "#0D4B8B",
     "welcome": "اختر رحلتك، وحلّق فوق بيرك."
   },
   "groups": [
