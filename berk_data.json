@@ -1,6 +1,5 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-09T18:47:41.665Z",
   "settings": {
     "appName": "BERK",
     "subtitle": "عالم التنانين",
@@ -31,6 +30,38 @@
       "accent": "#42d5ff",
       "order": 2,
       "published": true
+    }
+  ],
+  "posters": [
+    {
+      "id": "p1",
+      "title": "كيف تروض تنينك",
+      "subtitle": "البداية",
+      "image": "images\/poster_1.jpg"
+    },
+    {
+      "id": "p2",
+      "title": "كيف تروض تنينك 2",
+      "subtitle": "رحلة جديدة",
+      "image": "images\/poster_2.jpg"
+    },
+    {
+      "id": "p3",
+      "title": "أرشيف بيرك",
+      "subtitle": "أساطير التنانين",
+      "image": "images\/poster_3.jpg"
+    },
+    {
+      "id": "p_mucfcbnopl6",
+      "title": "فرسان قرية بيرك",
+      "subtitle": "المغامرة تبدأ الآن",
+      "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg"
+    },
+    {
+      "id": "p_my29je3uepc",
+      "title": "هيكاب",
+      "subtitle": "هيكاب وتوثليس",
+      "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_my29is49.jpg"
     }
   ],
   "episodes": [
@@ -126,32 +157,6 @@
       "published": true
     }
   ],
-  "posters": [
-    {
-      "id": "p1",
-      "title": "كيف تروض تنينك",
-      "subtitle": "البداية",
-      "image": "images\/poster_1.jpg"
-    },
-    {
-      "id": "p2",
-      "title": "كيف تروض تنينك 2",
-      "subtitle": "رحلة جديدة",
-      "image": "images\/poster_2.jpg"
-    },
-    {
-      "id": "p3",
-      "title": "أرشيف بيرك",
-      "subtitle": "أساطير التنانين",
-      "image": "images\/poster_3.jpg"
-    },
-    {
-      "id": "p_mucfcbnopl6",
-      "title": "فرسان قرية بيرك",
-      "subtitle": "المغامرة تبدأ الآن",
-      "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg"
-    }
-  ],
   "guide": [
     {
       "icon": "flame",
@@ -168,5 +173,6 @@
       "title": "السماء",
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
-  ]
+  ],
+  "updatedAt": "2026-12-25T00:39:25.715Z"
 }
