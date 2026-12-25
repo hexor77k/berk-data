@@ -56,12 +56,6 @@
       "title": "فرسان قرية بيرك",
       "subtitle": "المغامرة تبدأ الآن",
       "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg"
-    },
-    {
-      "id": "p_my29je3uepc",
-      "title": "هيكاب",
-      "subtitle": "هيكاب وتوثليس",
-      "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_my29is49.jpg"
     }
   ],
   "episodes": [
@@ -174,5 +168,5 @@
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
   ],
-  "updatedAt": "2026-12-25T00:39:25.715Z"
+  "updatedAt": "2026-12-25T00:40:17.933Z"
 }
