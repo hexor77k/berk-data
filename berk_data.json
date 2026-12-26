@@ -120,9 +120,10 @@
       "duration": "",
       "category": "مغامرة",
       "groupId": "g_mucf7clc2uo",
-      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg",
+      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucd4ebt.jpg",
       "video": "https:\/\/fembed.co\/embed\/L-n57NgN_dp1a",
-      "published": true
+      "published": true,
+      "featured": false
     },
     {
       "id": "e_mucf8yq8pan",
@@ -133,9 +134,10 @@
       "duration": "",
       "category": "مغامرة",
       "groupId": "g_mucf7clc2uo",
-      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg",
+      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucd4ebt.jpg",
       "video": "https:\/\/fembed.co\/embed\/x-bz_35Dou356",
-      "published": true
+      "published": true,
+      "featured": false
     },
     {
       "id": "e_mucf8yq8wlu",
@@ -146,9 +148,10 @@
       "duration": "",
       "category": "مغامرة",
       "groupId": "g_mucf7clc2uo",
-      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg",
+      "img": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucd4ebt.jpg",
       "video": "https:\/\/fembed.co\/embed\/BNFX-ziD_DNRj",
-      "published": true
+      "published": true,
+      "featured": false
     }
   ],
   "guide": [
@@ -168,5 +171,5 @@
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
   ],
-  "updatedAt": "2026-12-26T18:01:21.423Z"
+  "updatedAt": "2026-12-26T18:19:08.198Z"
 }
