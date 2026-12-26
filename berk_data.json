@@ -56,6 +56,12 @@
       "title": "فرسان قرية بيرك",
       "subtitle": "المغامرة تبدأ الآن",
       "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mucf75j3.jpg"
+    },
+    {
+      "id": "p_my4q6e89a0a",
+      "title": "BERK",
+      "subtitle": "",
+      "image": "images\/poster_hidden_world.jpg"
     }
   ],
   "episodes": [
@@ -168,5 +174,5 @@
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
   ],
-  "updatedAt": "2026-12-25T00:40:43.343Z"
+  "updatedAt": "2026-12-26T18:00:44.896Z"
 }
