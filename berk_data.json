@@ -6,7 +6,7 @@
     "heroKicker": "✦ من عالم بيرك ✦",
     "heroTitle": "كيف تروض تنينك",
     "heroDescription": "حين تصبح الصداقة أقوى من الخوف، تبدأ أعظم مغامرة بين فتى من الفايكنج وتنين لم يعرفه أحد حق المعرفة.",
-    "heroImage": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_mxgaxeu8.jpg",
+    "heroImage": "images\/poster_hidden_world.jpg",
     "accent": "#0D4B8B",
     "welcome": "اختر رحلتك، وحلّق فوق بيرك."
   },
@@ -171,5 +171,5 @@
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
   ],
-  "updatedAt": "2026-12-30T21:34:23.867Z"
+  "updatedAt": "2026-12-30T21:35:21.966Z"
 }
