@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "settings": {
     "appName": "BERK",
     "subtitle": "عالم التنانين",
@@ -37,7 +37,7 @@
       "id": "p1",
       "title": "كيف تروض تنينك",
       "subtitle": "البداية",
-      "image": "images\/poster_1.jpg"
+      "image": "https:\/\/raw.githubusercontent.com\/hexor77k\/berk-data\/main\/images\/img_myav4a5n.jpg"
     },
     {
       "id": "p2",
@@ -171,5 +171,5 @@
       "text": "مساحات جليدية وسماوات زرقاء تشعرك بأن المغامرة حولك."
     }
   ],
-  "updatedAt": "2026-12-30T21:35:21.966Z"
+  "updatedAt": "2026-12-31T01:05:48.950Z"
 }
